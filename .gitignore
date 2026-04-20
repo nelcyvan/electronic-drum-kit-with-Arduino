@@ -1,0 +1,23 @@
+# Build / CMake
+software/build/
+**/CMakeFiles/
+**/cmake_install.cmake
+**/CMakeCache.txt
+**/Makefile
+**/*.vcxproj*
+**/*.sln
+**/.vs/
+**/*.user
+**/*.obj
+**/*.ilk
+**/*.pdb
+**/*.exe
+**/*.lib
+**/*.exp
+**/*.tlog
+**/*.recipe
+**/*.lastbuildstate
+
+# OS
+.DS_Store
+Thumbs.db
